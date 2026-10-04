@@ -1,0 +1,12 @@
+{
+  "name": "arcavex-skills",
+  "owner": { "name": "Payam Ranjbar" },
+  "description": "Skills for the Arcavex rendering engine.",
+  "plugins": [
+    {
+      "name": "arcavex-org-installer",
+      "source": "./",
+      "description": "Set up a new organization's Arcavex design workspace: interview, visual option rounds, brand kit, scaffold, starter render, optional git sharing with a pinned engine."
+    }
+  ]
+}

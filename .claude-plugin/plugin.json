@@ -1,0 +1,7 @@
+{
+  "name": "arcavex-org-installer",
+  "version": "0.1.0",
+  "description": "Set up a new organization's Arcavex design workspace: interview, visual option rounds, brand kit, scaffold, starter render, optional git sharing with a pinned engine.",
+  "author": { "name": "Payam Ranjbar" },
+  "skills": ["./skills/"]
+}
