@@ -10,7 +10,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "arcavex-org-installer"
+SKILL = ROOT / "skills" / "arcavex-org-workspace-initializer"
 SCRIPTS = SKILL / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
@@ -259,7 +259,7 @@ class ManifestTest(unittest.TestCase):
 
     def test_installer_is_the_only_discoverable_skill(self):
         found = [p for p in (ROOT / "skills").rglob("SKILL.md")]
-        self.assertEqual([p.parent.name for p in found], ["arcavex-org-installer"])
+        self.assertEqual([p.parent.name for p in found], ["arcavex-org-workspace-initializer"])
 
 
 if __name__ == "__main__":

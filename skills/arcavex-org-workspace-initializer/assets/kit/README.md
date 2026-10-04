@@ -1,7 +1,7 @@
 # {{ORG_NAME}} Graphics
 
 Agent-driven design workspace for {{ORG_NAME}}, built on the Arcavex rendering engine.
-Created {{DATE}} by the `arcavex-org-installer` skill.
+Created {{DATE}} by the `arcavex-org-workspace-initializer` skill.
 
 ## How it works
 

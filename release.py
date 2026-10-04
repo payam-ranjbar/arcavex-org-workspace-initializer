@@ -3,11 +3,11 @@
 
   python release.py check [--tag v0.2.0]   # all manifests agree (and match the tag)
   python release.py bump 0.2.0             # write the version everywhere
-  python release.py build                  # dist/arcavex-org-installer-<version>.zip
+  python release.py build                  # dist/arcavex-org-workspace-initializer-<version>.zip
   python release.py tag                    # git tag v<version> on a clean tree (no push)
 
 The version lives in four places because each harness reads its own manifest:
-  skills/arcavex-org-installer/SKILL.md   metadata.version   (Agent Skills)
+  skills/arcavex-org-workspace-initializer/SKILL.md   metadata.version   (Agent Skills)
   package.json                            version            (pi package)
   .claude-plugin/plugin.json              version            (Claude Code plugin)
   .codex-plugin/plugin.json               version            (Codex plugin)
@@ -26,7 +26,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-NAME = "arcavex-org-installer"
+NAME = "arcavex-org-workspace-initializer"
 SKILL = ROOT / "skills" / NAME
 SKILL_MD = SKILL / "SKILL.md"
 JSON_MANIFESTS = [ROOT / "package.json", ROOT / ".claude-plugin" / "plugin.json",

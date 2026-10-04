@@ -1,5 +1,5 @@
 {
-  "name": "arcavex-org-installer",
+  "name": "arcavex-org-workspace-initializer",
   "version": "0.1.0",
   "description": "Set up a new organization's Arcavex design workspace: interview, visual option rounds, brand kit, scaffold, starter render, optional git sharing with a pinned engine.",
   "keywords": ["pi-package", "agent-skills", "arcavex"],

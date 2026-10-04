@@ -27,7 +27,7 @@ import shutil
 import sys
 from pathlib import Path
 
-NAME = "arcavex-org-installer"
+NAME = "arcavex-org-workspace-initializer"
 SOURCE = Path(__file__).resolve().parent / "skills" / NAME
 
 

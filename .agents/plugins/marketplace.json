@@ -3,7 +3,7 @@
   "interface": { "displayName": "Arcavex skills" },
   "plugins": [
     {
-      "name": "arcavex-org-installer",
+      "name": "arcavex-org-workspace-initializer",
       "source": { "source": "local", "path": "./" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Design"

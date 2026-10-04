@@ -1,5 +1,5 @@
 ---
-name: arcavex-org-installer
+name: arcavex-org-workspace-initializer
 description: Set up a new organization's Arcavex design workspace from scratch - interview the user about the organization and its brand, work out anything they are unsure of through visual option pages, then scaffold the workspace (brand kit, shared assets, template registry, workflow skills), render a starter poster and optionally share it through git with a pinned engine. Use whenever someone wants to onboard an organization, client or brand onto Arcavex, "install" or "initialize" a graphics workspace, create a brand kit for poster or social templates, or resume a setup whose SETUP.md is unfinished - even if they do not say "installer".
 license: MIT
 compatibility: Needs a shell, Python 3.9+, and a way for the user to open a local HTML file. Rendering needs the Arcavex engine; git mode needs git.
@@ -7,7 +7,7 @@ metadata:
   version: "0.1.0"
 ---
 
-# Arcavex org installer
+# Arcavex org workspace initializer
 
 Take an organization from "we need graphics" to a working Arcavex workspace: a
 grounded brand kit, a shared asset library with provenance, workflow skills, and

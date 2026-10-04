@@ -1,4 +1,4 @@
-# arcavex-org-installer
+# arcavex-org-workspace-initializer
 
 An Agent Skill that sets up a new organization's design workspace on the
 [Arcavex](https://github.com/payam-ranjbar/arcavex) rendering engine. It works in
@@ -22,14 +22,14 @@ Invoke it and it will:
 
 ## Install
 
-The skill lives in `skills/arcavex-org-installer/`. Pick the route for your harness.
+The skill lives in `skills/arcavex-org-workspace-initializer/`. Pick the route for your harness.
 
 | Harness | Command |
 |---|---|
-| Claude Code | `claude plugin marketplace add <owner>/arcavex-org-installer` then `claude plugin install arcavex-org-installer@arcavex-skills` |
-| pi | `pi install git:github.com/<owner>/arcavex-org-installer@v0.1.0` |
-| Codex | `codex plugin marketplace add <owner>/arcavex-org-installer`, or ask `$skill-installer` to install from `https://github.com/<owner>/arcavex-org-installer/tree/main/skills/arcavex-org-installer` |
-| Any of them | `npx skills add <owner>/arcavex-org-installer` |
+| Claude Code | `claude plugin marketplace add payam-ranjbar/arcavex-org-workspace-initializer` then `claude plugin install arcavex-org-workspace-initializer@arcavex-skills` |
+| pi | `pi install git:github.com/payam-ranjbar/arcavex-org-workspace-initializer` |
+| Codex | `codex plugin marketplace add payam-ranjbar/arcavex-org-workspace-initializer`, or ask `$skill-installer` to install from `https://github.com/payam-ranjbar/arcavex-org-workspace-initializer/tree/main/skills/arcavex-org-workspace-initializer` |
+| Any of them | `npx skills add payam-ranjbar/arcavex-org-workspace-initializer` |
 | No package manager | `git clone` this repo, then `python install.py` |
 
 `python install.py` copies the skill to `~/.agents/skills` (read by Codex and pi)
@@ -37,9 +37,8 @@ and `~/.claude/skills`. `--target`, `--project DIR`, `--link`, `--uninstall` and
 `--list` are described in `python install.py --help`.
 
 For an upload-based surface, `python release.py build` writes
-`dist/arcavex-org-installer-<version>.zip`.
+`dist/arcavex-org-workspace-initializer-<version>.zip`.
 
-Replace `<owner>` with the GitHub account this repository is published under.
 The Claude Code, Codex and `npx skills` routes follow each tool's documented
 manifest format but have not been exercised against a published copy of this
 repository yet; `install.py` and the pi package layout have been tested locally.
@@ -64,7 +63,7 @@ and ask to continue; the skill reads `SETUP.md`.
 ## Repository layout
 
 ```
-skills/arcavex-org-installer/   the skill (this is what gets installed)
+skills/arcavex-org-workspace-initializer/   the skill (this is what gets installed)
   SKILL.md                      phases and rules
   references/                   interview, visual rounds, git mode
   scripts/                      checklist.py, feedback_page.py, scaffold.py, engine_pin.py
