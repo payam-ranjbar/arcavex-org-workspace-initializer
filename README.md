@@ -1,5 +1,9 @@
 # arcavex-org-workspace-initializer
 
+> **Moved.** This skill now ships with the engine as `arcavex-workspace`, in
+> [payam-ranjbar/arcavex](https://github.com/payam-ranjbar/arcavex/tree/main/skills/arcavex-workspace).
+> Install Arcavex and run `arcavex skill install`. This repository is no longer updated.
+
 An Agent Skill that sets up a new organization's design workspace on the
 [Arcavex](https://github.com/payam-ranjbar/arcavex) rendering engine. It works in
 any agent harness that has a shell and can read Agent Skills: Claude Code, OpenAI
